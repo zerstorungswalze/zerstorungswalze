@@ -1,7 +1,11 @@
- ⚪ - "möchtest du erobern? eine einladung." - **fulfilled.**
+<p ></p>
+ ⚪ - "möchtest du erobern? eine einladung." - <a href="https://github.com/zerstorungswalze/weisser-reiter">fulfilled.<a/>
+ </p>
 
- 🔴 - "auch wenn es noch so fern ist, wohnt in beiden köpfen immer noch der wunsch nach zerstörung." - **fulfilled.**
-
+<p >
+ 🔴 - "auch wenn es noch so fern ist, wohnt in beiden köpfen immer noch der wunsch nach zerstörung." - <a href= "https://github.com/zerstorungswalze/roter-reiter">fulfilled.<a/>
+ </p>
+  
  ⚫ - "sich vom teufel zu distanzieren verhindert nicht immer die manifestation der hungersnot." - **on his way.**
 
  🟢 - "" - **on his way.**
