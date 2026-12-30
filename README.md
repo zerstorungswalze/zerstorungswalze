@@ -8,7 +8,7 @@
   
  ⚫ - "sich vom teufel zu distanzieren verhindert nicht immer die manifestation der hungersnot." - **fulfilled.**
 
- 🟢 - "" - **on his way.**
+ 🟢 - "nun bestimme jubel als den unvermeidlichen tod." - **on his way.**
 
 — the juggernaut will arise.
 
